@@ -1,2 +1,0 @@
-OutCampaignCreate
-OutCampaignDelete
