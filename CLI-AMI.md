@@ -1,0 +1,2 @@
+OutCampaignCreate
+OutCampaignDelete
