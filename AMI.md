@@ -64,7 +64,6 @@ MaxRetryCnt8: 5
 </pre>
 
 ## OutPlanShow
-<pre>
 `Action: OutPlanShow`
 `Uuid: 9b3e7cd0-0c3d-4b8d-ae8d-9dc787e4415e`
 
@@ -95,4 +94,3 @@ MaxRetryCnt8: 5
 `Event: OutPlanListComplete`
 `EventList: Complete`
 `ListItems: 1`
-</pre>
