@@ -96,3 +96,75 @@ Event: OutPlanListComplete
 EventList: Complete
 ListItems: 1
 </pre>
+
+<pre>
+Action: OutPlanShow
+
+Response: Success
+EventList: start
+Message: Plan List will follow
+
+Event: OutPlanEntry
+Uuid: 5ad6c7d8-535c-4cd3-b3e5-83ab420dcb56
+Name: sample_plan
+Detail: <unknown>
+DialMode: 1
+DialTimeout: 30000
+CallerId: <unknown>
+AnswerHandle: 1
+DlEndHandle: 1
+RetryDelay: 50000
+TrunkName: trunk_test_1
+MaxRetryCnt1: 5
+MaxRetryCnt2: 5
+MaxRetryCnt3: 5
+MaxRetryCnt4: 5
+MaxRetryCnt5: 5
+MaxRetryCnt6: 5
+MaxRetryCnt7: 5
+MaxRetryCnt8: 5
+
+Event: OutPlanEntry
+Uuid: 9b3e7cd0-0c3d-4b8d-ae8d-9dc787e4415e
+Name: <unknown>
+Detail: <unknown>
+DialMode: 0
+DialTimeout: 30000
+CallerId: <unknown>
+AnswerHandle: 1
+DlEndHandle: 1
+RetryDelay: 50000
+TrunkName: <unknown>
+MaxRetryCnt1: 5
+MaxRetryCnt2: 5
+MaxRetryCnt3: 5
+MaxRetryCnt4: 5
+MaxRetryCnt5: 5
+MaxRetryCnt6: 5
+MaxRetryCnt7: 5
+MaxRetryCnt8: 5
+
+Event: OutPlanEntry
+Uuid: dba66172-4f53-4a95-aaf4-94286d814745
+Name: <unknown>
+Detail: <unknown>
+DialMode: 0
+DialTimeout: 30000
+CallerId: <unknown>
+AnswerHandle: 1
+DlEndHandle: 1
+RetryDelay: 50000
+TrunkName: <unknown>
+MaxRetryCnt1: 5
+MaxRetryCnt2: 5
+MaxRetryCnt3: 5
+MaxRetryCnt4: 5
+MaxRetryCnt5: 5
+MaxRetryCnt6: 5
+MaxRetryCnt7: 5
+MaxRetryCnt8: 5
+
+Event: OutPlanListComplete
+EventList: Complete
+ListItems: 3
+</pre>
