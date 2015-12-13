@@ -217,17 +217,19 @@ EventList: start
 Message: Plan List will follow
 
 Event: OutPlanEntry
-Uuid: 5ad6c7d8-535c-4cd3-b3e5-83ab420dcb56
-Name: sample_plan
+Uuid: ea420201-480a-4af0-bdb7-568443896e70
+Name: TestPlan
 Detail: <unknown>
-DialMode: 1
+DialMode: 0
 DialTimeout: 30000
 CallerId: <unknown>
-AnswerHandle: 1
+AnswerHandle: 0
 DlEndHandle: 1
 RetryDelay: 50000
-TrunkName: trunk_test_1
-MaxRetryCnt1: 1
+TrunkName: <unknown>
+QueueName: <unknown>
+AmdMode: 0
+MaxRetryCnt1: 5
 MaxRetryCnt2: 5
 MaxRetryCnt3: 5
 MaxRetryCnt4: 5
@@ -235,6 +237,9 @@ MaxRetryCnt5: 5
 MaxRetryCnt6: 5
 MaxRetryCnt7: 5
 MaxRetryCnt8: 5
+TmCreate: 2015-12-09 14:06:20.442322
+TmDelete: <unknown>
+TmUpdate: <unknown>
 
 Event: OutPlanListComplete
 EventList: Complete
