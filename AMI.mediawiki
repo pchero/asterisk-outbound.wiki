@@ -1,24 +1,57 @@
-# AMI Action
-## OutCampaignCreate
-#### Description
+= AMI Action =
+== OutCampaignCreate ==
+=== Description ===
 Create new campaign.
 
-#### Parameters
-Name 
-Detail
-Plan
-Dlma
-Queue
+=== Syntax ===
+<pre>
+Action: OutCampaignCreate
+ActionID: <value>
+[Name:] <value>
+[Detail:] <value>
+[Plan:] <value>
+[Dlma:] <value>
+</pre>
 
-#### Response
-
+=== Arguments ===
+* Name - Name of campaign.
+* Detail - Description of campaign.
+* Plan - The UUID of plan.
+* Dlma - The UUID of dlma.
 
 ## OutCampaignDelete
 Uuid
 
 ## OutCampaignUpdate
 
-# AMI Event
+= AMI Event =
+== OutCampaignCreate ==
+=== Description ===
+Notify event message for campaign has been created.
+
+=== Syntax ===
+<pre>
+</pre>
+
+=== Arguments ===
+
+=== Example ===
+<pre>
+Event: OutCampaignCreate
+Privilege: message,all
+Uuid: 6de19b8c-0663-45a9-990f-879859c1b1e2
+Name: dcb0e532-fceb-4d25-94b5-2f35b6b7d96c
+Detail: TestDetail
+Status: 0
+Plan: 5ad6c7d8-535c-4cd3-b3e5-83ab420dcb56
+Dlma: e276d8be-a558-4546-948a-f99913a7fea2
+Queue: <unknown>
+TmCreate: 2015-12-09 13:20:17.935632
+TmDelete: <unknown>
+TmUpdate: <unknown>
+</pre>
+
+
 ## OutCampaignUpdate
 #### Description
 Notify event message for campaign info update.
