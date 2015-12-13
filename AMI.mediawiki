@@ -39,32 +39,46 @@ Notify event message for campaign has been created.
 <pre>
 Event: OutCampaignCreate
 Privilege: message,all
-Uuid: 6de19b8c-0663-45a9-990f-879859c1b1e2
-Name: dcb0e532-fceb-4d25-94b5-2f35b6b7d96c
+Uuid: 92dadd08-ac3c-47dc-a41b-10040643ee38
+Name: 1009c510-71aa-4736-89f9-9b39473271cc
 Detail: TestDetail
 Status: 0
 Plan: 5ad6c7d8-535c-4cd3-b3e5-83ab420dcb56
 Dlma: e276d8be-a558-4546-948a-f99913a7fea2
-Queue: <unknown>
-TmCreate: 2015-12-09 13:20:17.935632
+TmCreate: 2015-12-09 13:29:39.483175
 TmDelete: <unknown>
 TmUpdate: <unknown>
 </pre>
 
-
-## OutCampaignUpdate
-#### Description
+== OutCampaignUpdate ==
+=== Description ===
 Notify event message for campaign info update.
+
+=== Syntax ===
+
+=== Example ===
 <pre>
 Event: OutCampaignUpdate
 Privilege: message,all
-Uuid: 8cd1d05b-ad45-434f-9fde-4de801dee1c7
-Name: sample_campaign
-Detail: <unknown>
+Uuid: 92dadd08-ac3c-47dc-a41b-10040643ee38
+Name: 1009c510-71aa-4736-89f9-9b39473271cc
+Detail: Change
 Status: 0
 Plan: 5ad6c7d8-535c-4cd3-b3e5-83ab420dcb56
 Dlma: e276d8be-a558-4546-948a-f99913a7fea2
-Queue: 1c8eeabb-1dbc-4b75-a688-dd5b79b5afc6
+TmCreate: 2015-12-09 13:29:39.483175
+TmDelete: <unknown>
+TmUpdate: 2015-12-09 13:29:39.630756
+</pre>
+
+== OutCampaignDelete ==
+=== Description ===
+=== Syntax ===
+=== Example ===
+<pre>
+Event: OutCampaignDelete
+Privilege: message,all
+Uuid: 92dadd08-ac3c-47dc-a41b-10040643ee38
 </pre>
 
 ## OutPlanCreate
