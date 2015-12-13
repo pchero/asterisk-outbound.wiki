@@ -95,6 +95,91 @@ EventList: Complete
 ListItems: 1
 </pre>
 
+== OutPlanCreate ==
+=== Description ===
+Create new plan.
+
+=== Syntax ===
+<pre>
+Action: OutPlanCreate
+ActionID: <value>
+[Name:] <value>
+[Detail:] <value>
+[DialMode:] <value>
+[CallerId:] <value>
+[AnswerHandle:] <value>
+[DlEndHandle:] <value>
+[RetryDelay:] <value>
+[TrunkName:] <value>
+[QueueName:] <value>
+[AmdMode:] <value>
+[MaxRetry1:] <value>
+[MaxRetry2:] <value>
+[MaxRetry3:] <value>
+[MaxRetry4:] <value>
+[MaxRetry5:] <value>
+[MaxRetry6:] <value>
+[MaxRetry7:] <value>
+[MaxRetry8:] <value>
+</pre>
+
+=== Arguments ===
+=== Example ===
+<pre>
+Action: OutPlanCreate
+Name: TestPlan
+
+Response: Success
+Message: Plan created successfully
+</pre>
+
+== OutPlanShow ==
+=== Description ===
+Show specified|all plan info
+
+=== Syntax ===
+<pre>
+Action: OutPlanShow
+ActionID: <value>
+[Uuid:] <value>
+</pre>
+
+=== Arguments ===
+* Uuid - Plan UUID.
+
+=== Example ===
+<pre>
+Action: OutPlanShow
+
+Response: Success
+EventList: start
+Message: Plan List will follow
+
+Event: OutPlanEntry
+Uuid: 5ad6c7d8-535c-4cd3-b3e5-83ab420dcb56
+Name: sample_plan
+Detail: <unknown>
+DialMode: 1
+DialTimeout: 30000
+CallerId: <unknown>
+AnswerHandle: 1
+DlEndHandle: 1
+RetryDelay: 50000
+TrunkName: trunk_test_1
+MaxRetryCnt1: 1
+MaxRetryCnt2: 5
+MaxRetryCnt3: 5
+MaxRetryCnt4: 5
+MaxRetryCnt5: 5
+MaxRetryCnt6: 5
+MaxRetryCnt7: 5
+MaxRetryCnt8: 5
+
+Event: OutPlanListComplete
+EventList: Complete
+ListItems: 1
+</pre>
+
 = AMI Event =
 == OutCampaignCreate ==
 === Description ===
@@ -153,7 +238,7 @@ Uuid: 92dadd08-ac3c-47dc-a41b-10040643ee38
 </pre>
 
 == OutPlanCreate ==
-=== Description ==
+=== Description ===
 Notify event message for plan created.
 
 === Example ===
@@ -218,108 +303,13 @@ TmDelete: <unknown>
 TmUpdate: 2015-12-09 13:58:33.945415
 </pre>
 
-## OutPlanShow
+== OutPlanDelete ==
+=== Description ===
+Notify event message for plan deleted.
+
+=== Example ===
 <pre>
-Action: OutPlanShow
-Uuid: 9b3e7cd0-0c3d-4b8d-ae8d-9dc787e4415e
-
-Response: Success
-EventList: start
-Message: Plan List will follow
-
-Event: OutPlanEntry
-Uuid: 9b3e7cd0-0c3d-4b8d-ae8d-9dc787e4415e
-Name: <unknown>
-Detail: <unknown>
-DialMode: 0
-DialTimeout: 30000
-CallerId: <unknown>
-AnswerHandle: 1
-DlEndHandle: 1
-RetryDelay: 50000
-TrunkName: <unknown>
-MaxRetryCnt1: 5
-MaxRetryCnt2: 5
-MaxRetryCnt3: 5
-MaxRetryCnt4: 5
-MaxRetryCnt5: 5
-MaxRetryCnt6: 5
-MaxRetryCnt7: 5
-MaxRetryCnt8: 5
-
-Event: OutPlanListComplete
-EventList: Complete
-ListItems: 1
-</pre>
-
-<pre>
-Action: OutPlanShow
-
-Response: Success
-EventList: start
-Message: Plan List will follow
-
-Event: OutPlanEntry
-Uuid: 5ad6c7d8-535c-4cd3-b3e5-83ab420dcb56
-Name: sample_plan
-Detail: <unknown>
-DialMode: 1
-DialTimeout: 30000
-CallerId: <unknown>
-AnswerHandle: 1
-DlEndHandle: 1
-RetryDelay: 50000
-TrunkName: trunk_test_1
-MaxRetryCnt1: 5
-MaxRetryCnt2: 5
-MaxRetryCnt3: 5
-MaxRetryCnt4: 5
-MaxRetryCnt5: 5
-MaxRetryCnt6: 5
-MaxRetryCnt7: 5
-MaxRetryCnt8: 5
-
-Event: OutPlanEntry
-Uuid: 9b3e7cd0-0c3d-4b8d-ae8d-9dc787e4415e
-Name: <unknown>
-Detail: <unknown>
-DialMode: 0
-DialTimeout: 30000
-CallerId: <unknown>
-AnswerHandle: 1
-DlEndHandle: 1
-RetryDelay: 50000
-TrunkName: <unknown>
-MaxRetryCnt1: 5
-MaxRetryCnt2: 5
-MaxRetryCnt3: 5
-MaxRetryCnt4: 5
-MaxRetryCnt5: 5
-MaxRetryCnt6: 5
-MaxRetryCnt7: 5
-MaxRetryCnt8: 5
-
-Event: OutPlanEntry
-Uuid: dba66172-4f53-4a95-aaf4-94286d814745
-Name: <unknown>
-Detail: <unknown>
-DialMode: 0
-DialTimeout: 30000
-CallerId: <unknown>
-AnswerHandle: 1
-DlEndHandle: 1
-RetryDelay: 50000
-TrunkName: <unknown>
-MaxRetryCnt1: 5
-MaxRetryCnt2: 5
-MaxRetryCnt3: 5
-MaxRetryCnt4: 5
-MaxRetryCnt5: 5
-MaxRetryCnt6: 5
-MaxRetryCnt7: 5
-MaxRetryCnt8: 5
-
-Event: OutPlanListComplete
-EventList: Complete
-ListItems: 3
+Event: OutPlanDelete
+Privilege: message,all
+Uuid: 945e7631-047f-49a8-a389-fb52ebc8ca45
 </pre>
