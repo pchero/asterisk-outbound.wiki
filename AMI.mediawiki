@@ -133,6 +133,67 @@ Response: Success
 Message: Plan created successfully
 </pre>
 
+== OutPlanUpdate ==
+=== Description ===
+Update plan.
+
+=== Syntax ===
+<pre>
+Action: OutPlanUpdate
+ActionID: <value>
+Uuid: <value>
+[Name:] <value>
+[Detail:] <value>
+[DialMode:] <value>
+[CallerId:] <value>
+[AnswerHandle:] <value>
+[DlEndHandle:] <value>
+[RetryDelay:] <value>
+[TrunkName:] <value>
+[QueueName:] <value>
+[AmdMode:] <value>
+[MaxRetry1:] <value>
+[MaxRetry2:] <value>
+[MaxRetry3:] <value>
+[MaxRetry4:] <value>
+[MaxRetry5:] <value>
+[MaxRetry6:] <value>
+[MaxRetry7:] <value>
+[MaxRetry8:] <value>
+</pre>
+
+=== Arguments ===
+=== Example ===
+<pre>
+Action: OutPlanUpdate
+Uuid: 5afaae0f-2f38-4f64-99b1-c4b8e55819c5
+Name: UpdatePlan
+
+Response: Success
+Message: Plan updated successfully
+</pre>
+
+== OutPlanDelete ==
+=== Description ===
+Delete plan.
+
+=== Syntax ===
+<pre>
+Action: OutPlanDelete
+ActionID: <value>
+Uuid: <value>
+</pre>
+
+=== Arguments ===
+=== Example ===
+<pre>
+Action:OutPlanDelete
+Uuid: 5afaae0f-2f38-4f64-99b1-c4b8e55819c5
+
+Response: Success
+Message: Plan deleted successfully
+</pre>
+
 == OutPlanShow ==
 === Description ===
 Show specified|all plan info
