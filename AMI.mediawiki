@@ -57,6 +57,44 @@ Uuid: <value>
 === Arguments ===
 * Uuid - Campaign UUID
 
+== OutCampaignShow ==
+=== Decription ===
+Show specified|all campaign info
+
+=== Syntax ===
+<pre>
+Action: OutCampaignShow
+ActionID: <value>
+[Uuid:] <value>
+</pre>
+
+=== Arguments ===
+* Uuid - Campaign UUID
+
+=== Example ===
+<pre>
+Action: OutCampaignShow
+
+Response: Success
+EventList: start
+Message: Campaign List will follow
+
+Event: OutCampaignEntry
+Uuid: 8cd1d05b-ad45-434f-9fde-4de801dee1c7
+Name: sample_campaign
+Detail: <unknown>
+Status: 0
+Plan: 5ad6c7d8-535c-4cd3-b3e5-83ab420dcb56
+Dlma: e276d8be-a558-4546-948a-f99913a7fea2
+TmCreate: <unknown>
+TmDelete: <unknown>
+TmUpdate: 2015-12-09 12:36:57.747215
+
+Event: OutCampaignListComplete
+EventList: Complete
+ListItems: 1
+</pre>
+
 = AMI Event =
 == OutCampaignCreate ==
 === Description ===
