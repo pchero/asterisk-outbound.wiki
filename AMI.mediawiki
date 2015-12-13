@@ -19,10 +19,41 @@ ActionID: <value>
 * Plan - The UUID of plan.
 * Dlma - The UUID of dlma.
 
-## OutCampaignDelete
-Uuid
+== OutCampaignUpdate ==
+=== Description ===
+Update specified campaign info
 
-## OutCampaignUpdate
+=== Syntax ===
+<pre>
+Action: OutCampaignUpdate
+ActionID: <value>
+Uuid: <value>
+[Name:] <value>
+[Detail:] <value>
+[Status:] <value>
+[Plan:] <value>
+[Dlma:] <value>
+</pre>
+
+=== Arguments ===
+* Uuid - Campaign UUID
+* Name - Update campaign name.
+* Detail - Update campaign description.
+* Status - Update campaign status.
+* Plan - Update campaign plan.
+* Dlma - Update campaign dlma.
+
+== OutCampaignDelete ==
+=== Description ===
+Delete specified campaign.
+
+=== Syntax ===
+Action: OutCampaignDelete
+ActionID: <value>
+Uuid: <value>
+
+=== Arguments ===
+* Uuid - Campaign UUID
 
 = AMI Event =
 == OutCampaignCreate ==
