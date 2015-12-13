@@ -152,25 +152,26 @@ Privilege: message,all
 Uuid: 92dadd08-ac3c-47dc-a41b-10040643ee38
 </pre>
 
-## OutPlanCreate
+== OutPlanCreate ==
+=== Description ==
+Notify event message for plan created.
+
+=== Example ===
 <pre>
-Action: OutPlanCreate
-
-Response: Success
-Message: Plan created successfully
-
 Event: OutPlanCreate
 Privilege: message,all
-Uuid: 9b3e7cd0-0c3d-4b8d-ae8d-9dc787e4415e
-Name: <unknown>
-Detail: <unknown>
+Uuid: 945e7631-047f-49a8-a389-fb52ebc8ca45
+Name: TestPlan
+Detail: TestDetail
 DialMode: 0
 DialTimeout: 30000
 CallerId: <unknown>
-AnswerHandle: 1
+AnswerHandle: 0
 DlEndHandle: 1
 RetryDelay: 50000
 TrunkName: <unknown>
+QueueName: <unknown>
+AmdMode: 0
 MaxRetryCnt1: 5
 MaxRetryCnt2: 5
 MaxRetryCnt3: 5
@@ -179,6 +180,42 @@ MaxRetryCnt5: 5
 MaxRetryCnt6: 5
 MaxRetryCnt7: 5
 MaxRetryCnt8: 5
+TmCreate: 2015-12-09 13:58:33.765672
+TmDelete: <unknown>
+TmUpdate: <unknown>
+</pre>
+
+== OutPlanUpdate ==
+=== Description ===
+Notify event message for plan updated.
+
+=== Example ===
+<pre>
+Event: OutPlanUpdate
+Privilege: message,all
+Uuid: 945e7631-047f-49a8-a389-fb52ebc8ca45
+Name: TestPlan
+Detail: Change
+DialMode: 0
+DialTimeout: 30000
+CallerId: <unknown>
+AnswerHandle: 0
+DlEndHandle: 1
+RetryDelay: 50000
+TrunkName: <unknown>
+QueueName: <unknown>
+AmdMode: 0
+MaxRetryCnt1: 5
+MaxRetryCnt2: 5
+MaxRetryCnt3: 5
+MaxRetryCnt4: 5
+MaxRetryCnt5: 5
+MaxRetryCnt6: 5
+MaxRetryCnt7: 5
+MaxRetryCnt8: 5
+TmCreate: 2015-12-09 13:58:33.765672
+TmDelete: <unknown>
+TmUpdate: 2015-12-09 13:58:33.945415
 </pre>
 
 ## OutPlanShow
