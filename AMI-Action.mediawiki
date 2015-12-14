@@ -249,3 +249,74 @@ Event: OutPlanListComplete
 EventList: Complete
 ListItems: 1
 </pre>
+
+= Dlma =
+== OutDlmaCreate ==
+=== Description ===
+Create new dlma.
+
+=== Syntax ===
+<pre>
+Action: OutDlmaCreate
+ActionID: <value>
+[Name:] <value>
+[Detail:] <value>
+</pre>
+
+=== Arguments ===
+* Name - Dlma name.
+* Detail - Dlma description.
+
+=== Example ===
+<pre>
+Action: OutDlmaCreate
+Name: TestDlma
+Detail: Test Dlma description
+
+Response: Success
+Message: Dlma created successfully
+</pre>
+
+== OutDlmaUpdate ==
+=== Description ===
+Update dlma.
+
+=== Syntax ===
+<pre>
+Action: OutDlmaUpdate
+ActionID: <value>
+Uuid: <value>
+[Name:] <value>
+[Detail:] <value>
+</pre>
+
+=== Example ===
+<pre>
+Action: OutDlmaUpdate
+Uuid: 7d44c651-ca4d-4939-9caa-333f9fc023b3
+Name: Updated dlma name
+Detail: Updated dlma detail 
+
+Response: Success
+Message: Dlma updated successfully
+</pre>
+
+== OutDlmaDelete ==
+=== Syntax ===
+<pre>
+Action: OutDlmaDelete
+ActionID: <value>
+Uuid: <value>
+</pre>
+
+=== Arguments ===
+* Uuid - Dlma UUID.
+
+=== Example ===
+<pre>
+Action: OutDlmaDelete
+Uuid: 7d44c651-ca4d-4939-9caa-333f9fc023b3
+
+Response: Success
+Message: Dlma deleted successfully
+</pre>
