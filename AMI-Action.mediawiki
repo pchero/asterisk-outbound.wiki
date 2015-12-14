@@ -341,18 +341,15 @@ EventList: start
 Message: Dlma List will follow
 
 Event: OutDlmaEntry
-Uuid: 86405882-769b-4182-a37c-5d6be23c9fb0
-Name: fc26ab49-5d1f-4c1f-a9cc-8c83e9219ce4
-Detail: TestDetail
-DlTable: <unknown>
-
-Event: OutDlmaEntry
-Uuid: e276d8be-a558-4546-948a-f99913a7fea2
-Name: sample_dial_list
+Uuid: c0f28cb1-b0c6-4636-a9c1-3b4037e96e0a
+Name: <unknown>
 Detail: <unknown>
-DlTable: e276d8bea5584546948af99913a7fea2
+DlTable: c0f28cb1b0c64636a9c13b4037e96e0a
+TmCreate: 2015-12-09 20:36:39.281442
+TmDelete: <unknown>
+TmUpdate: <unknown>
 
 Event: OutDlmaListComplete
 EventList: Complete
-ListItems: 2
+ListItems: 1
 </pre>
