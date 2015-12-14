@@ -135,3 +135,49 @@ Event: OutPlanDelete
 Privilege: message,all
 Uuid: 945e7631-047f-49a8-a389-fb52ebc8ca45
 </pre>
+
+= Dlma =
+== OutDlmaCreate ==
+=== Description ===
+Notify event message for dlma created.
+
+=== Example ===
+<pre>
+Event: OutDlmaCreate
+Privilege: message,all
+Uuid: a0dc9df7-89bd-4c2c-ac81-bc7fbc54ff96
+Name: 8e6a4214-6e1c-47a3-946f-661e6cf58c04
+Detail: TestDetail
+DlTable: a0dc9df789bd4c2cac81bc7fbc54ff96
+TmCreate: 2015-12-09 19:12:51.753941
+TmDelete: <unknown>
+TmUpdate: <unknown>
+</pre>
+
+== OutDlmaUpdate ==
+=== Description ===
+Notify event message for dlma updated.
+
+=== Example ===
+<pre>
+Event: OutDlmaUpdate
+Privilege: message,all
+Uuid: a0dc9df7-89bd-4c2c-ac81-bc7fbc54ff96
+Name: 8e6a4214-6e1c-47a3-946f-661e6cf58c04
+Detail: Change
+DlTable: a0dc9df789bd4c2cac81bc7fbc54ff96
+TmCreate: 2015-12-09 19:12:51.753941
+TmDelete: <unknown>
+TmUpdate: 2015-12-09 19:12:51.884059
+</pre>
+
+== OutDlmaDelete ==
+=== Description ===
+Notify event message for dlma deleted.
+
+=== Example ===
+<pre>
+Event: OutDlmaDelete
+Privilege: message,all
+Uuid: a0dc9df7-89bd-4c2c-ac81-bc7fbc54ff96
+</pre>
