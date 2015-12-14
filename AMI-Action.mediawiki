@@ -320,3 +320,39 @@ Uuid: 7d44c651-ca4d-4939-9caa-333f9fc023b3
 Response: Success
 Message: Dlma deleted successfully
 </pre>
+
+== OutDlmaShow ==
+=== Syntax ===
+<pre>
+Action: OutDlmaShow
+ActionID: <value>
+[Uuid:] <value>
+</pre>
+
+=== Arguments ===
+* Uuid - Dlma UUID.
+
+=== Example ===
+<pre>
+Action: OutDlmaShow
+
+Response: Success
+EventList: start
+Message: Dlma List will follow
+
+Event: OutDlmaEntry
+Uuid: 86405882-769b-4182-a37c-5d6be23c9fb0
+Name: fc26ab49-5d1f-4c1f-a9cc-8c83e9219ce4
+Detail: TestDetail
+DlTable: <unknown>
+
+Event: OutDlmaEntry
+Uuid: e276d8be-a558-4546-948a-f99913a7fea2
+Name: sample_dial_list
+Detail: <unknown>
+DlTable: e276d8bea5584546948af99913a7fea2
+
+Event: OutDlmaListComplete
+EventList: Complete
+ListItems: 2
+</pre>
