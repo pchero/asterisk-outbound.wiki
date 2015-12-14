@@ -1,2 +1,137 @@
 = Overview =
 AMI event message of asterisk-outbound.
+
+= Campaign =
+== OutCampaignCreate ==
+=== Description ===
+Notify event message for campaign has been created.
+
+=== Syntax ===
+<pre>
+</pre>
+
+=== Arguments ===
+
+=== Example ===
+<pre>
+Event: OutCampaignCreate
+Privilege: message,all
+Uuid: 92dadd08-ac3c-47dc-a41b-10040643ee38
+Name: 1009c510-71aa-4736-89f9-9b39473271cc
+Detail: TestDetail
+Status: 0
+Plan: 5ad6c7d8-535c-4cd3-b3e5-83ab420dcb56
+Dlma: e276d8be-a558-4546-948a-f99913a7fea2
+TmCreate: 2015-12-09 13:29:39.483175
+TmDelete: <unknown>
+TmUpdate: <unknown>
+</pre>
+
+== OutCampaignUpdate ==
+=== Description ===
+Notify event message for campaign info update.
+
+=== Syntax ===
+
+=== Example ===
+<pre>
+Event: OutCampaignUpdate
+Privilege: message,all
+Uuid: 92dadd08-ac3c-47dc-a41b-10040643ee38
+Name: 1009c510-71aa-4736-89f9-9b39473271cc
+Detail: Change
+Status: 0
+Plan: 5ad6c7d8-535c-4cd3-b3e5-83ab420dcb56
+Dlma: e276d8be-a558-4546-948a-f99913a7fea2
+TmCreate: 2015-12-09 13:29:39.483175
+TmDelete: <unknown>
+TmUpdate: 2015-12-09 13:29:39.630756
+</pre>
+
+== OutCampaignDelete ==
+=== Description ===
+=== Syntax ===
+=== Example ===
+<pre>
+Event: OutCampaignDelete
+Privilege: message,all
+Uuid: 92dadd08-ac3c-47dc-a41b-10040643ee38
+</pre>
+
+= Plan =
+== OutPlanCreate ==
+=== Description ===
+Notify event message for plan created.
+
+=== Example ===
+<pre>
+Event: OutPlanCreate
+Privilege: message,all
+Uuid: 945e7631-047f-49a8-a389-fb52ebc8ca45
+Name: TestPlan
+Detail: TestDetail
+DialMode: 0
+DialTimeout: 30000
+CallerId: <unknown>
+AnswerHandle: 0
+DlEndHandle: 1
+RetryDelay: 50000
+TrunkName: <unknown>
+QueueName: <unknown>
+AmdMode: 0
+MaxRetryCnt1: 5
+MaxRetryCnt2: 5
+MaxRetryCnt3: 5
+MaxRetryCnt4: 5
+MaxRetryCnt5: 5
+MaxRetryCnt6: 5
+MaxRetryCnt7: 5
+MaxRetryCnt8: 5
+TmCreate: 2015-12-09 13:58:33.765672
+TmDelete: <unknown>
+TmUpdate: <unknown>
+</pre>
+
+== OutPlanUpdate ==
+=== Description ===
+Notify event message for plan updated.
+
+=== Example ===
+<pre>
+Event: OutPlanUpdate
+Privilege: message,all
+Uuid: 945e7631-047f-49a8-a389-fb52ebc8ca45
+Name: TestPlan
+Detail: Change
+DialMode: 0
+DialTimeout: 30000
+CallerId: <unknown>
+AnswerHandle: 0
+DlEndHandle: 1
+RetryDelay: 50000
+TrunkName: <unknown>
+QueueName: <unknown>
+AmdMode: 0
+MaxRetryCnt1: 5
+MaxRetryCnt2: 5
+MaxRetryCnt3: 5
+MaxRetryCnt4: 5
+MaxRetryCnt5: 5
+MaxRetryCnt6: 5
+MaxRetryCnt7: 5
+MaxRetryCnt8: 5
+TmCreate: 2015-12-09 13:58:33.765672
+TmDelete: <unknown>
+TmUpdate: 2015-12-09 13:58:33.945415
+</pre>
+
+== OutPlanDelete ==
+=== Description ===
+Notify event message for plan deleted.
+
+=== Example ===
+<pre>
+Event: OutPlanDelete
+Privilege: message,all
+Uuid: 945e7631-047f-49a8-a389-fb52ebc8ca45
+</pre>
