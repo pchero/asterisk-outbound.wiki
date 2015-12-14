@@ -1,4 +1,7 @@
-= AMI Action =
+= Overview =
+AMI action message for Asterisk-outbound.
+
+= Campaign =
 == OutCampaignCreate ==
 === Description ===
 Create new campaign.
@@ -95,6 +98,7 @@ EventList: Complete
 ListItems: 1
 </pre>
 
+= Plan =
 == OutPlanCreate ==
 === Description ===
 Create new plan.
