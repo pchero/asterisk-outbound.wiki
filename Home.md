@@ -1,9 +1,18 @@
 # Welcome to the asterisk-outbound wiki!
 
+**Asterisk-outbound is Asterisk module for managing the outbound call.**
+- Intelligent strategy automatic dialling.
+- Campaign/Plan/Dial_list/Dial_result management.
+- AMI Action/Event message support.
 
-# Basic concept
-Show how the asterisk-outbound working.
+**To get more detail info, see below sections.**
 
-# AMI
-Shows AMI Action/Event messages
+[Basic concept](https://github.com/pchero/olive/wiki/Basic-concept)
 
+[Installation](https://github.com/pchero/olive/wiki/Installation)
+
+[Configuration](https://github.com/pchero/olive/wiki/Configuration)
+
+[AMI_Action](https://github.com/pchero/asterisk-outbound/wiki/AMI-Action)
+
+[AMI_Event](https://github.com/pchero/asterisk-outbound/wiki/AMI-Event)
