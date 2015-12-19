@@ -1,0 +1,26 @@
+== Concept ==
+=== Principle ===
+The asterisk-outbound has a 5W1H principle.
+* Campaign : Determine why make a call(Why).
+* Plan : Determine how/when/who to make a call(How/When/Who).
+* Dial list : Determine where/what call heading for(Where/What).
+
+== Campaign ==
+== Plan ==
+=== Basic ===
+Determine dialling strategy. Determine which dial info would be dialling.
+<pre>
+UUI delivery.(Determine which X-header will be used)
+Answer handle.(Determine what kind of voice answer handle. -human, machine, not sure)
+Dial mode(power, predictive, desktop, sms, ...)
+Determine which dial number would be used.
+Determine how many diallings. (Service level)
+Determine which trunk will be used.
+</pre>
+
+=== Dial mode ===
+
+=== Dial list ===
+
+Create dialplan for dialing.
+
