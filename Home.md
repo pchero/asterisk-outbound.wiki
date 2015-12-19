@@ -7,11 +7,11 @@
 
 **To get more detail info, see below sections.**
 
-[Basic concept](https://github.com/pchero/olive/wiki/Basic-concept)
+[Basic concept](https://github.com/pchero/asterisk-outbound/wiki/Basic-concept)
 
-[Installation](https://github.com/pchero/olive/wiki/Installation)
+[Installation](https://github.com/pchero/asterisk-outbound/wiki/Installation)
 
-[Configuration](https://github.com/pchero/olive/wiki/Configuration)
+[Configuration](https://github.com/pchero/asterisk-outbound/wiki/Configuration)
 
 [AMI_Action](https://github.com/pchero/asterisk-outbound/wiki/AMI-Action)
 
